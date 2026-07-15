@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wicked Reject Beats — Buy Hip-Hop, Boom Bap & Trap Beats Online</title>
+<meta name="description" content="Wicked Reject Beats sells original hip-hop, boom bap, trap, and drill instrumentals starting at $30. Stream free previews, pick a license, and get instant delivery.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Wicked Reject Beats">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wicked Reject Beats — Buy Hip-Hop, Boom Bap & Trap Beats Online">
+<meta property="og:description" content="Original hip-hop, boom bap, trap, and drill beats starting at $30. Free previews, instant delivery, licenses from non-exclusive to full buyout.">
+<meta property="og:site_name" content="Wicked Reject Beats">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Wicked Reject Beats — Buy Hip-Hop, Boom Bap & Trap Beats Online">
+<meta name="twitter:description" content="Original hip-hop, boom bap, trap, and drill beats starting at $30. Free previews, instant delivery, licenses from non-exclusive to full buyout.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- Structured data: who this is and what's for sale, for search engines and AI answer engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "Wicked Reject Beats",
+  "genre": ["Hip-Hop", "Boom Bap", "Trap", "Drill"],
+  "description": "Independent beatmaker selling original hip-hop, boom bap, trap, and drill instrumentals with instant digital delivery.",
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Reject License (MP3 + tagged WAV)",
+      "price": "30",
+      "priceCurrency": "USD"
+    },
+    {
+      "@type": "Offer",
+      "name": "Repress License (untagged WAV + stems)",
+      "price": "80",
+      "priceCurrency": "USD"
+    },
+    {
+      "@type": "Offer",
+      "name": "Exclusive License (full rights transfer)",
+      "price": "300",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "300"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What genres of beats does Wicked Reject Beats sell?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Wicked Reject Beats sells original hip-hop instrumentals across boom bap, trap, drill, and dark soul styles, typically ranging from 86 to 150 BPM." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much do the beats cost?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Prices start at $30 for a non-exclusive Reject license, $80 for a Repress license with untagged stems, and $300 and up for a full exclusive rights transfer." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I preview a beat before buying?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every track on the site has a free streaming preview with a clickable waveform, so you can hear the beat before ordering." }
+    },
+    {
+      "@type": "Question",
+      "name": "How is a beat delivered after purchase?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Orders are placed through the site's contact form, which opens a pre-filled email. Delivery and licensing paperwork follow by email, typically within a day." }
+    },
+    {
+      "@type": "Question",
+      "name": "What's included in an exclusive beat license?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The Exclusive license includes full trackout stems, unlimited commercial use, and full rights transfer — the beat is taken off the site and not resold to anyone else." }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#f2ede1;
+    --bg:#171512;
+    --bg-raised:#1f1c17;
+    --paper:#e8dfc8;
+    --stamp-red:#c4302b;
+    --mustard:#e0a92b;
+    --line: rgba(242,237,225,0.14);
+    --mono: 'Space Mono', monospace;
+    --display: 'Anton', sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--mono);
+    background-image:
+      radial-gradient(circle at 15% 10%, rgba(196,48,43,0.07), transparent 40%),
+      radial-gradient(circle at 85% 30%, rgba(224,169,43,0.06), transparent 45%);
+  }
+  a{color:inherit;}
+  ::selection{background:var(--stamp-red); color:var(--ink);}
+
+  @media (prefers-reduced-motion: no-preference){
+    .reveal{opacity:0; transform:translateY(14px); animation:rise 0.7s ease forwards;}
+    .reveal.d1{animation-delay:.08s} .reveal.d2{animation-delay:.16s} .reveal.d3{animation-delay:.24s}
+    @keyframes rise{to{opacity:1; transform:translateY(0);}}
+  }
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:22px 6vw;
+    font-size:12px; letter-spacing:.14em; text-transform:uppercase;
+    border-bottom:1px solid var(--line);
+  }
+  .topbar .mark{font-family:var(--display); font-size:18px; letter-spacing:.04em;}
+  .topbar nav a{margin-left:22px; text-decoration:none; opacity:.75; transition:opacity .2s;}
+  .topbar nav a:hover, .topbar nav a:focus-visible{opacity:1; color:var(--mustard);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;
+    padding:14vh 6vw 12vh;
+    border-bottom:1px solid var(--line);
+    overflow:hidden;
+  }
+  .hero-eyebrow{
+    font-size:12px; letter-spacing:.22em; text-transform:uppercase; color:var(--mustard);
+    margin:0 0 18px;
+  }
+  .hero h1{
+    font-family:var(--display);
+    font-weight:400;
+    font-size:clamp(48px, 10vw, 128px);
+    line-height:.92;
+    margin:0;
+    letter-spacing:.01em;
+    text-transform:uppercase;
+  }
+  .hero h1 .line2{color:var(--paper);}
+  .stamp{
+    position:absolute;
+    top:16vh; right:7vw;
+    border:4px solid var(--stamp-red);
+    color:var(--stamp-red);
+    font-family:var(--display);
+    text-transform:uppercase;
+    padding:10px 18px;
+    font-size:22px;
+    letter-spacing:.08em;
+    transform:rotate(-11deg);
+    border-radius:6px;
+    opacity:.9;
+    mix-blend-mode:screen;
+    user-select:none;
+  }
+  .hero p.sub{
+    max-width:520px;
+    margin:26px 0 40px;
+    font-size:15px;
+    line-height:1.7;
+    color:var(--paper);
+    opacity:.85;
+  }
+  .cta-row{display:flex; gap:16px; flex-wrap:wrap;}
+  .btn{
+    display:inline-block;
+    font-family:var(--mono); font-weight:700;
+    font-size:13px; letter-spacing:.08em; text-transform:uppercase;
+    padding:14px 26px;
+    border-radius:2px;
+    text-decoration:none;
+    cursor:pointer;
+    border:1px solid var(--ink);
+    transition:transform .15s ease, background .2s ease, color .2s ease;
+  }
+  .btn:hover, .btn:focus-visible{transform:translateY(-2px);}
+  .btn-solid{background:var(--stamp-red); border-color:var(--stamp-red); color:var(--ink);}
+  .btn-solid:hover{background:#a92722;}
+  .btn-ghost{background:transparent; color:var(--ink);}
+  .btn-ghost:hover{background:var(--ink); color:var(--bg);}
+
+  /* ---------- section shell ---------- */
+  section{padding:9vh 6vw;}
+  .section-head{
+    display:flex; justify-content:space-between; align-items:flex-end;
+    margin-bottom:44px; gap:20px; flex-wrap:wrap;
+    border-bottom:1px solid var(--line);
+    padding-bottom:18px;
+  }
+  .section-head h2{
+    font-family:var(--display); text-transform:uppercase; font-weight:400;
+    font-size:clamp(28px,4vw,44px); margin:0; letter-spacing:.01em;
+  }
+  .section-head .count{font-size:12px; letter-spacing:.1em; text-transform:uppercase; opacity:.6;}
+
+  /* ---------- tracklist ---------- */
+  .tape{border-top:1px solid var(--line);}
+  .track{
+    display:grid;
+    grid-template-columns:52px auto 1fr auto auto auto;
+    align-items:center;
+    gap:18px;
+    padding:20px 10px;
+    border-bottom:1px solid var(--line);
+    transition:background .2s ease;
+  }
+  .track:hover{background:var(--bg-raised);}
+  .track .num{font-size:12px; color:var(--mustard); letter-spacing:.05em;}
+  .track .title-wrap .title{font-family:var(--display); font-size:20px; text-transform:uppercase; letter-spacing:.01em;}
+  .track .title-wrap .meta{font-size:11px; letter-spacing:.08em; text-transform:uppercase; opacity:.6; margin-top:4px;}
+
+  .play-btn{
+    width:38px; height:38px; border-radius:50%;
+    border:1px solid var(--paper); background:transparent; color:var(--paper);
+    display:flex; align-items:center; justify-content:center;
+    cursor:pointer; flex-shrink:0; padding:0;
+    transition:background .2s ease, border-color .2s ease, color .2s ease;
+  }
+  .play-btn:hover, .play-btn:focus-visible{border-color:var(--mustard); color:var(--mustard);}
+  .play-btn.playing{background:var(--mustard); border-color:var(--mustard); color:var(--bg);}
+  .play-btn svg{width:13px; height:13px; pointer-events:none;}
+  .play-btn .icon-pause{display:none;}
+  .play-btn.playing .icon-play{display:none;}
+  .play-btn.playing .icon-pause{display:block;}
+
+  .waveform{position:relative; display:flex; align-items:flex-end; gap:2px; height:26px; cursor:pointer;}
+  .waveform span{width:3px; background:var(--paper); opacity:.4; border-radius:1px; transition:opacity .15s ease;}
+  .track:hover .waveform span{opacity:.55;}
+  .waveform .progress{
+    position:absolute; top:0; left:0; height:100%; width:0%;
+    overflow:hidden; pointer-events:none;
+  }
+  .waveform .progress span{opacity:1; background:var(--mustard);}
+  .tag{
+    font-size:10px; letter-spacing:.1em; text-transform:uppercase;
+    border:1px solid var(--line); padding:5px 9px; border-radius:20px; opacity:.75;
+    white-space:nowrap;
+  }
+  .price{font-family:var(--display); font-size:18px; color:var(--paper); white-space:nowrap;}
+  .buy-link{
+    font-size:11px; letter-spacing:.08em; text-transform:uppercase;
+    text-decoration:none; color:var(--mustard);
+    border:none; border-bottom:1px solid var(--mustard);
+    background:none; font-family:var(--mono); cursor:pointer;
+    padding:0 0 2px; white-space:nowrap;
+  }
+  .buy-link:hover, .buy-link:focus-visible{color:var(--ink); border-color:var(--ink);}
+
+  @media (max-width:760px){
+    .track{grid-template-columns:28px 38px 1fr; row-gap:8px;}
+    .waveform{grid-column:1 / -1; order:4;}
+    .price{grid-column:1; order:5;}
+    .buy-link{grid-column:2 / -1; order:5; justify-self:end;}
+    .tag{grid-column:1/-1; order:3;}
+  }
+
+  /* ---------- licenses ---------- */
+  .license-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .license{
+    background:var(--bg); padding:34px 26px;
+  }
+  .license.featured{background:var(--bg-raised);}
+  .license .name{font-family:var(--display); text-transform:uppercase; font-size:24px; margin:0 0 6px;}
+  .license .price{font-size:26px; color:var(--stamp-red); margin:0 0 20px; font-family:var(--display);}
+  .license ul{list-style:none; margin:0; padding:0; font-size:12.5px; line-height:2.1; opacity:.85;}
+  .license li::before{content:"— "; color:var(--mustard);}
+  @media (max-width:760px){.license-grid{grid-template-columns:1fr;}}
+
+  /* ---------- about / process ---------- */
+  .about{
+    display:grid; grid-template-columns:1fr 1fr; gap:60px;
+    border-top:1px solid var(--line);
+  }
+  .about p{font-size:14.5px; line-height:1.9; opacity:.85; max-width:52ch;}
+  .about h2{font-family:var(--display); text-transform:uppercase; font-size:clamp(26px,4vw,38px); font-weight:400; margin-top:0;}
+  @media (max-width:760px){.about{grid-template-columns:1fr;}}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{border-top:1px solid var(--line);}
+  .faq-item{padding:24px 0; border-bottom:1px solid var(--line);}
+  .faq-item h3{
+    font-family:var(--display); text-transform:uppercase; font-weight:400;
+    font-size:17px; margin:0 0 8px; letter-spacing:.01em;
+  }
+  .faq-item p{font-size:13.5px; line-height:1.8; opacity:.8; margin:0; max-width:64ch;}
+
+  /* ---------- footer ---------- */
+  footer{
+    border-top:1px solid var(--line);
+    padding:40px 6vw 60px;
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;
+    font-size:11px; letter-spacing:.08em; text-transform:uppercase; opacity:.65;
+  }
+  footer a{text-decoration:none; margin-left:16px;}
+  footer a:hover{color:var(--mustard);}
+  footer button.link-like{
+    background:none; border:none; padding:0; margin-left:16px; cursor:pointer;
+    font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase;
+    color:inherit; opacity:.65;
+  }
+  footer button.link-like:hover{color:var(--mustard); opacity:1;}
+
+  /* ---------- order modal ---------- */
+  .modal-overlay{
+    position:fixed; inset:0; background:rgba(10,9,7,0.82);
+    display:none; align-items:center; justify-content:center;
+    padding:24px; z-index:100;
+  }
+  .modal-overlay.open{display:flex;}
+  .modal{
+    background:var(--bg-raised);
+    border:1px solid var(--line);
+    width:100%; max-width:440px;
+    padding:32px 30px;
+    position:relative;
+    max-height:90vh; overflow-y:auto;
+  }
+  .modal-close{
+    position:absolute; top:18px; right:18px;
+    background:none; border:1px solid var(--line); color:var(--ink);
+    width:30px; height:30px; border-radius:50%; cursor:pointer;
+    font-size:16px; line-height:1; display:flex; align-items:center; justify-content:center;
+  }
+  .modal-close:hover, .modal-close:focus-visible{border-color:var(--mustard); color:var(--mustard);}
+  .modal h3{
+    font-family:var(--display); text-transform:uppercase; font-weight:400;
+    font-size:26px; margin:0 0 4px; letter-spacing:.01em;
+  }
+  .modal .modal-sub{font-size:12px; opacity:.65; margin:0 0 24px;}
+  .field{margin-bottom:16px;}
+  .field label{
+    display:block; font-size:11px; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--mustard); margin-bottom:7px;
+  }
+  .field input, .field select, .field textarea{
+    width:100%; background:var(--bg); border:1px solid var(--line); color:var(--ink);
+    font-family:var(--mono); font-size:13px; padding:11px 12px; border-radius:2px;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{outline:none; border-color:var(--mustard);}
+  .field textarea{resize:vertical; min-height:80px;}
+  .modal .btn{width:100%; text-align:center; margin-top:6px;}
+  .modal-note{font-size:11px; opacity:.55; margin-top:14px; line-height:1.6;}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="mark">WICKED REJECT BEATS</div>
+  <nav aria-label="Primary">
+    <a href="#catalog">Catalog</a><a href="#licensing">Licensing</a><a href="#faq">FAQ</a><a href="#" data-open-modal>Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <p class="hero-eyebrow reveal">Hip-hop beats that missed the cut &mdash; on purpose</p>
+  <h1 class="reveal d1">Every beat<br><span class="line2">here got rejected</span></h1>
+  <div class="stamp reveal d2">Rejected</div>
+  <p class="sub reveal d2">Buy original hip-hop, boom bap, trap, and drill instrumentals from an independent producer. Tracks that got passed over by A&amp;Rs, ghosted by artists, or shelved &mdash; too raw, too weird, too loud. Their loss. Free previews, instant download, real drums, no loops off the shelf.</p>
+  <div class="cta-row reveal d3">
+    <a href="#catalog" class="btn btn-solid">Browse the reject pile</a>
+    <a href="#licensing" class="btn btn-ghost">See licensing</a>
+  </div>
+</section>
+
+<section id="catalog" aria-labelledby="catalog-heading">
+  <div class="section-head">
+    <h2 id="catalog-heading">The reject pile</h2>
+    <span class="count">8 hip-hop beats &middot; updated weekly</span>
+  </div>
+  <p style="max-width:60ch; font-size:13.5px; opacity:.7; margin:-24px 0 36px; line-height:1.8;">Boom bap, trap, drill, and dark soul instrumentals, 86&ndash;150 BPM. Click any track to stream a free preview before you buy.</p>
+
+  <div class="tape" id="tape"><!-- rows injected by tracks.js + player script below --></div>
+</section>
+
+<section id="licensing" aria-labelledby="licensing-heading">
+  <div class="section-head">
+    <h2 id="licensing-heading">Licensing</h2>
+    <span class="count">Instant delivery after purchase</span>
+  </div>
+  <div class="license-grid">
+    <div class="license">
+      <p class="name">Reject</p>
+      <p class="price">$30</p>
+      <ul>
+        <li>MP3 + tagged WAV</li>
+        <li>Untagged after 10k streams</li>
+        <li>Up to 5,000 streams</li>
+        <li>Non-exclusive</li>
+      </ul>
+    </div>
+    <div class="license featured">
+      <p class="name">Repress</p>
+      <p class="price">$80</p>
+      <ul>
+        <li>Untagged WAV + trackout stems</li>
+        <li>Unlimited streams</li>
+        <li>Monetized on all platforms</li>
+        <li>Non-exclusive</li>
+      </ul>
+    </div>
+    <div class="license">
+      <p class="name">Exclusive</p>
+      <p class="price">$300+</p>
+      <ul>
+        <li>Full stems, all rights transferred</li>
+        <li>Beat pulled from the pile for good</li>
+        <li>Unlimited everything</li>
+        <li>Contract on request</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div>
+    <h2>Why "reject"</h2>
+    <p>Every beat on this page was turned down by somebody first &mdash; a session that fizzled, an artist who wanted something safer, a placement that fell through. I kept making them anyway. That's the whole pitch: unfiltered hip-hop instrumentals nobody asked for, priced like it, sounding better than the stuff that got picked.</p>
+  </div>
+  <div>
+    <h2>How it works</h2>
+    <p>Pick a track, pick a license, hit buy. You'll get a reply within a day with a download link and the paperwork for anything above the Reject tier. No accounts, no subscriptions &mdash; just beats leaving the pile.</p>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-heading">
+  <div class="section-head">
+    <h2 id="faq-heading">Frequently asked questions</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3>What genres of beats does Wicked Reject Beats sell?</h3>
+      <p>Original hip-hop instrumentals across boom bap, trap, drill, and dark soul styles, typically ranging from 86 to 150 BPM.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How much do the beats cost?</h3>
+      <p>Prices start at $30 for a non-exclusive Reject license, $80 for a Repress license with untagged stems, and $300 and up for a full exclusive rights transfer.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Can I preview a beat before buying?</h3>
+      <p>Yes &mdash; every track has a free streaming preview with a clickable waveform, so you can hear it in full before ordering.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How is a beat delivered after purchase?</h3>
+      <p>Orders go through the contact form, which opens a pre-filled email. Delivery and licensing paperwork follow by email, typically within a day.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What's included in an exclusive beat license?</h3>
+      <p>Full trackout stems, unlimited commercial use, and full rights transfer &mdash; the beat is taken off the site and not resold to anyone else.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div>&copy; 2026 Wicked Reject Beats</div>
+  <div>
+    <button class="link-like" type="button" data-open-modal>Order / Contact</button>
+    <a href="#catalog">Catalog</a>
+    <a href="#licensing">Licensing</a>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" id="modalClose" aria-label="Close">&times;</button>
+    <h3 id="modalTitle">Order a beat</h3>
+    <p class="modal-sub">Fill this out and it'll open a pre-filled email to send &mdash; nothing is submitted automatically.</p>
+    <form id="orderForm">
+      <div class="field">
+        <label for="ofName">Name</label>
+        <input type="text" id="ofName" required>
+      </div>
+      <div class="field">
+        <label for="ofEmail">Your email</label>
+        <input type="email" id="ofEmail" required>
+      </div>
+      <div class="field">
+        <label for="ofTrack">Track</label>
+        <input type="text" id="ofTrack">
+      </div>
+      <div class="field">
+        <label for="ofLicense">License</label>
+        <select id="ofLicense">
+          <option>Reject &mdash; $30</option>
+          <option>Repress &mdash; $80</option>
+          <option>Exclusive &mdash; $300+</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="ofMessage">Message (optional)</label>
+        <textarea id="ofMessage" placeholder="Anything else &mdash; deadline, custom request, etc."></textarea>
+      </div>
+      <button type="submit" class="btn btn-solid">Send order</button>
+      <p class="modal-note">Opens your email app with everything filled in, addressed to wikedrejectbeats@gmail.com &mdash; just hit send from there.</p>
+    </form>
+  </div>
+</div>
+
+<script src="tracks.js"></script>
+<script>
+  const BAR_COUNT = 34;
+  const tape = document.getElementById('tape');
+  let currentAudio = null;
+  let currentBtn = null;
+  let currentProgressEl = null;
+
+  function heightsFor(seed) {
+    const heights = [];
+    for (let i = 0; i < BAR_COUNT; i++) {
+      const h = 4 + Math.round(22 * Math.abs(Math.sin(i * 1.3 + seed)));
+      heights.push(Math.max(4, Math.min(26, h)));
+    }
+    return heights;
+  }
+
+  function buildBars(container, heights) {
+    heights.forEach(h => {
+      const bar = document.createElement('span');
+      bar.style.height = h + 'px';
+      container.appendChild(bar);
+    });
+  }
+
+  function stopCurrent() {
+    if (currentAudio) {
+      currentAudio.pause();
+      currentBtn && currentBtn.classList.remove('playing');
+      currentProgressEl && (currentProgressEl.style.width = '0%');
+    }
+    currentAudio = null;
+    currentBtn = null;
+    currentProgressEl = null;
+  }
+
+  (TRACKS || []).forEach((t, i) => {
+    const num = String(i + 1).padStart(2, '0');
+    const row = document.createElement('div');
+    row.className = 'track';
+    row.innerHTML = `
+      <div class="num">${num}</div>
+      <button class="play-btn" type="button" aria-label="Preview ${t.title}">
+        <svg class="icon-play" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.5v13l11-6.5-11-6.5z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 16 16" fill="currentColor"><rect x="2" y="1.5" width="4" height="13"/><rect x="10" y="1.5" width="4" height="13"/></svg>
+      </button>
+      <div class="title-wrap"><div class="title">${t.title}</div><div class="meta">${t.bpm} BPM &middot; ${t.key} &middot; ${t.tags}</div></div>
+      <div class="waveform" role="slider" aria-label="Seek ${t.title}" tabindex="0">
+        <div class="progress"></div>
+      </div>
+      <div class="price">${t.price}</div>
+      <button type="button" class="buy-link" data-open-modal data-track="${t.title.replace(/"/g, '&quot;')}">Buy</button>
+    `;
+    tape.appendChild(row);
+
+    const waveform = row.querySelector('.waveform');
+    const progressEl = row.querySelector('.progress');
+    const heights = heightsFor(i);
+    buildBars(waveform, heights);
+    buildBars(progressEl, heights);
+
+    const btn = row.querySelector('.play-btn');
+    const audio = new Audio();
+    audio.preload = 'none';
+    audio.src = t.preview;
+
+    function setProgress(ratio) {
+      progressEl.style.width = (Math.min(1, Math.max(0, ratio)) * 100) + '%';
+    }
+
+    audio.addEventListener('timeupdate', () => {
+      if (audio.duration) setProgress(audio.currentTime / audio.duration);
+    });
+    audio.addEventListener('ended', () => {
+      btn.classList.remove('playing');
+      setProgress(0);
+      if (currentAudio === audio) { currentAudio = null; currentBtn = null; currentProgressEl = null; }
+    });
+    audio.addEventListener('error', () => {
+      row.querySelector('.title').textContent = t.title + ' (preview unavailable)';
+    });
+
+    btn.addEventListener('click', () => {
+      if (currentAudio === audio) {
+        if (audio.paused) { audio.play(); btn.classList.add('playing'); }
+        else { audio.pause(); btn.classList.remove('playing'); }
+        return;
+      }
+      stopCurrent();
+      audio.currentTime = 0;
+      audio.play();
+      btn.classList.add('playing');
+      currentAudio = audio;
+      currentBtn = btn;
+      currentProgressEl = progressEl;
+    });
+
+    function seek(e) {
+      if (!audio.duration) return;
+      const rect = waveform.getBoundingClientRect();
+      const x = (e.touches ? e.touches[0].clientX : e.clientX) - rect.left;
+      const ratio = Math.min(1, Math.max(0, x / rect.width));
+      audio.currentTime = ratio * audio.duration;
+      setProgress(ratio);
+      if (currentAudio !== audio) {
+        stopCurrent();
+        audio.play();
+        btn.classList.add('playing');
+        currentAudio = audio;
+        currentBtn = btn;
+        currentProgressEl = progressEl;
+      }
+    }
+    waveform.addEventListener('click', seek);
+    waveform.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); btn.click(); }
+    });
+  });
+
+  // ---------- order / contact modal ----------
+  const ORDER_EMAIL = 'wikedrejectbeats@gmail.com';
+  const overlay = document.getElementById('modalOverlay');
+  const modalClose = document.getElementById('modalClose');
+  const orderForm = document.getElementById('orderForm');
+  const trackField = document.getElementById('ofTrack');
+  let lastFocused = null;
+
+  function openModal(trackName) {
+    lastFocused = document.activeElement;
+    trackField.value = trackName || '';
+    overlay.classList.add('open');
+    document.getElementById('ofName').focus();
+    document.addEventListener('keydown', onEsc);
+  }
+  function closeModal() {
+    overlay.classList.remove('open');
+    document.removeEventListener('keydown', onEsc);
+    lastFocused && lastFocused.focus();
+  }
+  function onEsc(e) { if (e.key === 'Escape') closeModal(); }
+
+  document.querySelectorAll('[data-open-modal]').forEach(el => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      openModal(el.getAttribute('data-track'));
+    });
+  });
+  modalClose.addEventListener('click', closeModal);
+  overlay.addEventListener('click', (e) => { if (e.target === overlay) closeModal(); });
+
+  orderForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('ofName').value.trim();
+    const email = document.getElementById('ofEmail').value.trim();
+    const track = trackField.value.trim();
+    const license = document.getElementById('ofLicense').value;
+    const message = document.getElementById('ofMessage').value.trim();
+
+    const subject = track ? `Order: "${track}"` : 'Beat order / inquiry';
+    const bodyLines = [
+      `Name: ${name}`,
+      `Reply-to email: ${email}`,
+      track ? `Track: ${track}` : null,
+      `License: ${license}`,
+      message ? `Message: ${message}` : null,
+    ].filter(Boolean);
+    const body = bodyLines.join('\n');
+
+    const mailto = `mailto:${ORDER_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = mailto;
+    closeModal();
+    orderForm.reset();
+  });
+</script>
+
+</body>
+</html>
